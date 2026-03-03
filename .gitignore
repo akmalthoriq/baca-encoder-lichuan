@@ -1,0 +1,9 @@
+Debug/
+Release/
+*.elf
+*.list
+*.map
+*.o
+*.d
+*.su
+.settings/
